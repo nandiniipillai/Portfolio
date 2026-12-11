@@ -115,8 +115,10 @@ grown to 997 words and 11 images, longer than a full case study; it was cut to
   from this. Use Tailwind bracket classes for anything that changes by viewport.
 - **Match a frame's `aspect` to the source image ratio** — these frames are
   `object-cover`, so a 0.88 capture in a `16/10` box loses ~40% of its height.
-- **Cap a video's container at its native pixel width** (LUCA's walkthrough is
-  1350×760 → `max-w-[1350px]`). Wider only adds blur. Re-encode screen
+- **Cap a video's container at its native pixel width.** Wider only adds blur.
+  (LUCA's walkthrough is now a 1920×1080 tour of the redesign Figma screens,
+  built from Figma renders with headless Chrome + ffmpeg; container stays
+  `max-w-[1350px]`.) Re-encode screen
   recordings before shipping — the LUCA master went 22.6 MB → 1.1 MB with no
   visible text loss. Always set a `poster`.
 - **`next/image` with `fill` needs `position: relative` on the parent**, and a

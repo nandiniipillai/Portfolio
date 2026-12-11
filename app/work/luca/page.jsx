@@ -584,15 +584,15 @@ export default function LucaPage() {
               See LUCA in motion
             </ScrollReveal>
             <Prose>
-              The full flow, from job description upload through the CV and cover letter
-              optimisers to interview practice.
+              The full flow in the redesigned screens, from job description upload through the
+              CV and cover letter optimisers to interview practice.
             </Prose>
           </div>
           <ScrollReveal>
             <div className="mx-auto max-w-[1350px] mt-8">
-              {/* Dark chrome on a black stage: the recording is pillarboxed with pure #000
-                  on some segments, so a black stage absorbs the bars instead of showing
-                  them as bands against a white frame. */}
+              {/* Tour of the redesigned Figma screens (1920×1080), rendered as a calm
+                  camera pass over each screen. No URL in the chrome: this design is not
+                  what is live on luca.lancaster.ac.uk. */}
               <div className="w-full rounded-xl md:rounded-2xl overflow-hidden border border-white/[0.14] bg-black shadow-2xl">
                 <div className="flex items-center gap-1 px-2.5 py-2 bg-[#1a1a1e] border-b border-white/[0.06]">
                   <span className="flex gap-1" aria-hidden="true">
@@ -600,14 +600,11 @@ export default function LucaPage() {
                     <span className="w-1.5 h-1.5 rounded-full bg-[#FEBC2E]" />
                     <span className="w-1.5 h-1.5 rounded-full bg-[#28C840]" />
                   </span>
-                  <span className="mx-auto text-[10px] text-fog bg-white/[0.06] rounded-full px-2 py-0.5">
-                    luca.lancaster.ac.uk
-                  </span>
                 </div>
                 <video
                   src="/assets/luca/walkthrough.mp4"
                   poster="/assets/luca/walkthrough-poster.jpg"
-                  aria-label="Walkthrough of LUCA, from job description upload through the CV and cover letter optimisers to interview feedback"
+                  aria-label="Tour of the redesigned LUCA screens: home, application overview, employer insights, CV and cover letter optimisers, practice questions, mock interviews, a live question with feedback, and the interview report"
                   autoPlay
                   muted
                   loop
@@ -616,6 +613,17 @@ export default function LucaPage() {
                   preload="metadata"
                   className="block w-full h-auto bg-black"
                 />
+              </div>
+              <div className="mt-5 text-center">
+                <a
+                  href="https://www.figma.com/proto/ZVMY2hXhECLwtr3vCR8TpC/Lancaster-University-Careers-Assistant--LUCA-?node-id=4380-7809&p=f&scaling=scale-down&content-scaling=fixed&page-id=10%3A4627&starting-point-node-id=4381%3A8608&show-proto-sidebar=1"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 text-sm text-silver border border-white/[0.18] rounded-full px-4 py-2 hover:border-white/40 transition-colors motion-reduce:transition-none"
+                >
+                  Try the prototype yourself in Figma
+                  <span aria-hidden="true">↗</span>
+                </a>
               </div>
             </div>
           </ScrollReveal>
