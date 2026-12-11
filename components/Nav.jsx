@@ -34,8 +34,6 @@ export default function Nav() {
         </span>
       </div>
       <div className="flex items-center gap-2 text-[15px] text-fog leading-none">
-        <LiveClock locationOnly className="hidden sm:inline" />
-        <span className="hidden sm:inline text-ash">•</span>
         <LiveClock timeOnly />
       </div>
     </motion.nav>

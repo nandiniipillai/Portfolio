@@ -7,7 +7,7 @@ export default function Footer() {
       <div className="mx-auto max-w-6xl flex flex-col md:flex-row gap-6 md:items-end md:justify-between">
         <div>
           <div className="text-silver text-lg font-heading tracking-tightest">{SITE.name}</div>
-          <div className="mt-1">{SITE.title} · {SITE.location}</div>
+          <div className="mt-1">{SITE.title}</div>
         </div>
         <div className="flex flex-wrap gap-x-6 gap-y-2">
           <a className="hover:text-silver transition-colors" href={`mailto:${SITE.email}`}>{SITE.email}</a>
