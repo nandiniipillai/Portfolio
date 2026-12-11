@@ -303,14 +303,13 @@ export default function LucaPage() {
           <ScrollReveal>
             <div className="mx-auto max-w-6xl">
               <BrowserShot
-                src="/assets/luca/landing-existing-user.png"
-                alt="LUCA application dashboard — the job-description gate, and Continue-where-you-left-off cards for saved applications"
-                url="luca.lancaster.ac.uk"
-                aspect="1920/1353"
+                src="/assets/luca/redesign-home.png"
+                alt="LUCA home — paste a job description to set up the CV, cover letter and interview practice for it, a list of active applications with progress per tool, and the next step for BlackRock"
+                aspect="1920/1080"
                 priority
               />
               <p className="mt-3 text-[11px] tracking-[0.24em] uppercase text-ash text-center">
-                One uploaded role, and every tool hanging off it
+                One uploaded role, and every tool hanging off it · redesigned screens
               </p>
             </div>
           </ScrollReveal>
@@ -414,9 +413,9 @@ export default function LucaPage() {
           ]} />
           <div className="mx-auto max-w-3xl mt-8">
             <BrowserShot
-              src="/assets/luca/interview-feedback.png"
-              alt="Interview feedback — overview panel with company and role, and a summary scoring strengths and areas for improvement"
-              aspect="970/590"
+              src="/assets/luca/redesign-interview-report.png"
+              alt="Interview report — an overall score of 74, Strong, a summary, five competencies compared with the previous interview, what worked and ways to strengthen, and a score for each answer"
+              aspect="1920/1285"
             />
             <p className="mt-3 text-fog/70 text-sm">
               The coaching output a simulated interview produces — the payoff the arithmetic was arguing for.
@@ -445,32 +444,28 @@ export default function LucaPage() {
               why="Students who skipped the upload got generic feedback. Parsing the role once keeps everything after it specific."
               imgSide="left"
               media={
-                <div className="mx-auto w-full max-w-[360px]">
-                  <BrowserShot
-                    src="/assets/luca/cv-rolesummary.png"
-                    alt="AI role summary parsed from the job description, with the specific skills the role rewards listed as chips"
-                    aspect="520/850"
-                  />
-                </div>
+                <BrowserShot
+                  src="/assets/luca/redesign-overview.png"
+                  alt="Application overview for BlackRock — the parsed role with its tags, the next step, and every tool for this application (CV, cover letter, employer insights, practice questions, mock interviews) with its progress"
+                  aspect="1920/1080"
+                />
               }
             />
             <DecisionRow
               label="A checklist instead of a wall of feedback"
               points={[
                 'Open-ended tasks broken into small, completable steps.',
-                'Progress shown as a percentage and a task count, not a page of AI prose.',
+                'Progress shown as a task count and a bar per section, not a page of AI prose.',
                 'Coach-not-writer framing, with version control that shows learning over time.',
               ]}
               why="Students treated AI output as final. A checklist makes the work theirs to complete."
               imgSide="right"
               media={
-                <div className="mx-auto w-full max-w-[420px]">
-                  <BrowserShot
-                    src="/assets/luca/cv-checklist.png"
-                    alt="CV optimiser checklist — 40% complete, 5 of 27 tasks, with a skill expanded"
-                    aspect="981/1196"
-                  />
-                </div>
+                <BrowserShot
+                  src="/assets/luca/redesign-cv-optimiser.png"
+                  alt="CV optimiser — 12 of 27 tasks done, CV sections with a progress bar each, Skills to highlight expanded into tick-off tasks, and a keyword check against the role"
+                  aspect="1920/1080"
+                />
               }
             />
             <DecisionRow
@@ -483,9 +478,9 @@ export default function LucaPage() {
               imgSide="left"
               media={
                 <BrowserShot
-                  src="/assets/luca/interview-setup.png"
-                  alt="Interview type selection — Real, Training, and graduate video submission practice"
-                  aspect="1924/1090"
+                  src="/assets/luca/redesign-interview-setup.png"
+                  alt="New mock interview — choose Training, Real, Quick round or Graduate video submission, each with a one-line description of when to use it"
+                  aspect="1920/1080"
                 />
               }
             />
@@ -499,9 +494,9 @@ export default function LucaPage() {
               imgSide="right"
               media={
                 <BrowserShot
-                  src="/assets/luca/employer-salary.png"
-                  alt="Employer insights — average salary benchmarks for the role across comparable employers"
-                  aspect="760/555"
+                  src="/assets/luca/redesign-employer-insights.png"
+                  alt="Employer insights for BlackRock — the role, the company, starting salaries against comparable employers, the office location and the sources it was read from"
+                  aspect="1920/1502"
                 />
               }
             />
