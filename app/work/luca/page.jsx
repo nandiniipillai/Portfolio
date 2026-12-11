@@ -10,6 +10,7 @@ import SlideFigure from '@/components/SlideFigure';
 import ScrollReveal from '@/components/ScrollReveal';
 import CaseStudyNav from '@/components/CaseStudyNav';
 import { ISSSystemBoard, ISSCoreStrip } from '@/components/ISSDesignSystem';
+import LucaTokenSystem from '@/components/LucaTokenSystem';
 
 const ACCENT = '#F0576B';
 
@@ -676,13 +677,15 @@ export default function LucaPage() {
             type sizes per screen, and six teals doing the same job.
           </Prose>
           <Prose>
-            Instead of inventing a palette, I took the design tokens straight from iLancaster
-            and kept them verbatim as the first layer of a three-layer token system. My first
-            heading typeface was rejected twice, and the root cause was a font stack that
-            quietly picked up an unrelated font installed on my machine. The fix mirrors
-            lancaster.ac.uk: Lexia Bold once per page for the title, Effra Bold for structure,
-            and Arial for everything students read.
+            Instead of inventing a palette, I took iLancaster&apos;s colours, Lancaster red
+            among them, as the base of a four-layer token system: base, semantic colour,
+            semantic type and component, 434 variables in all. My first heading typeface was
+            rejected twice, and the root cause was a font stack that quietly picked up an
+            unrelated font installed on my machine. The fix was one family held in one
+            variable: Effra, the University&apos;s brand face, with Figtree standing in, so
+            switching is a single change.
           </Prose>
+          <LucaTokenSystem />
           <Prose>
             Review rounds tightened every screen, but each one drifted further from the layouts the
             team had already approved. So I rebuilt each screen to match its original export again,

@@ -56,7 +56,9 @@ Unknown routes redirect to `/` (`next.config.mjs`).
   `MetricGrid`, `HandNote`, `AssetPlaceholder`) · `SplitRow` · `SlideFigure` ·
   `OutcomeSpine` · `ISSDesignSystem` (the shared ISS/iLancaster design system
   rebuilt live from her Figma library — `ISSSystemBoard` on both iLancaster and LUCA, `ISSCoreStrip` on
-  LUCA). Each case-study page also defines small **local** components
+  LUCA) · `LucaTokenSystem` (LUCA's own 4-collection, 434-variable token system
+  from the LUCA Figma Style Kit, Light/Dark switch, Figtree via next/font; sits in
+  the LUCA rebuild section). Each case-study page also defines small **local** components
   (`AtAGlance`, `DecisionRow`/`FeatureRow`, `WideFeature`, a diagram).
 - **Brief:** `BriefPage` (wobble/oracle).
 - **About/contact:** `ExperienceTimeline` · `ContactForm`.
