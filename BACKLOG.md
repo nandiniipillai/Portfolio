@@ -23,21 +23,11 @@ the page, pending the v3 copy (`E:\Portfolio 2026\…\portfolio-developer\portfo
 ran the usability tests), "role-aware" (it is a mode the user switches), and the 2023
 dates visible in the screen captures (designed in 2025).
 
-**LUCA build check, 2026-11-17:** `next build` passes with the LUCA rebuild sections
-(all 14 routes prerender). `next lint` reported the files as ignored, so lint is
-effectively unrun; 375/768/1280 still not eyeballed.
-
-**LUCA 2026 rebuild sections, 2026-11-23.** Two sections in
-`app/work/luca/page.jsx` after the results (coded-prototype rebuild: 3
-`DecisionRow`s + a `MetricGrid`) and two learnings. Crops
-`public/assets/luca/prototype-{report,answers,live}.png` re-shot after the
-prototype was re-matched to the original exports and given an unslop polish;
-captions, aspect ratios and bullets updated to what the crops show. A
-before/after pair (original `interview-populated.png` vs
-`prototype-interviews.png`, both 16:9) now opens the rebuild decisions. `npm run
-lint` and `npm run build` pass. Still open: eyeball 375/768/1280 in a browser,
-and Nandini to approve the new wording. Decision count is 7 (4 + 3), one over
-the ~6 guideline.
+**LUCA coded-prototype sections removed, 2026-12-12.** Nandini cut both 2026 rebuild
+sections ("Rebuilding LUCA as a coded prototype..." and "The prototype is verified...")
+and their five images. LUCA now has one design-system section: the iLancaster
+origin, the inherited/adapted pair, then `LucaTokenSystem` (the LUCA Figma Style Kit).
+Main screens and walkthrough come from the LUCA redesign Figma file.
 
 **Design audit for Digital Product Design roles, 2026-08-05.** Working the fix
 list below one item at a time. Done so far: title → "Product Designer"

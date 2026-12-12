@@ -5,11 +5,11 @@ import Zoom from 'react-medium-image-zoom';
 import 'react-medium-image-zoom/dist/styles.css';
 import { motion } from 'framer-motion';
 import CaseStudyShell from '@/components/CaseStudyShell';
-import { Section, Prose, SubList, PullQuote, MetricCard, MetricGrid } from '@/components/CaseBits';
+import { Section, Prose, SubList, PullQuote } from '@/components/CaseBits';
 import SlideFigure from '@/components/SlideFigure';
 import ScrollReveal from '@/components/ScrollReveal';
 import CaseStudyNav from '@/components/CaseStudyNav';
-import { ISSSystemBoard, ISSCoreStrip } from '@/components/ISSDesignSystem';
+import { ISSCoreStrip } from '@/components/ISSDesignSystem';
 import LucaTokenSystem from '@/components/LucaTokenSystem';
 
 const ACCENT = '#F0576B';
@@ -519,15 +519,14 @@ export default function LucaPage() {
           </PullQuote>
         </Section>
 
-        {/* 8b. Design system — inherited from iLancaster, adapted for the web.
-            "Added" items are only patterns visible in the shipped LUCA screens. */}
+        {/* 8b. Design system — LUCA's own token system from the LUCA Figma file
+            (Style Kit page), built on iLancaster's. The only design-system section. */}
         <Section title="One shared system, adapted for the web" tone="sunken">
           <Prose>
             LUCA didn&apos;t start from a blank file. It was built on the design system
             from iLancaster, the university&apos;s student app, which by then was the shared
-            foundation for every ISS Innovation Hub product. This is that system.
+            foundation for every ISS Innovation Hub product.
           </Prose>
-          <ISSSystemBoard />
           <Prose>
             But iLancaster is a mobile app, and LUCA was a web platform built from
             scratch, so the system had to be adapted rather than copied.
@@ -539,11 +538,11 @@ export default function LucaPage() {
                 <ISSCoreStrip />
                 <ul className="mt-4 space-y-2 text-fog text-sm md:text-base leading-relaxed">
                   <li>Lancaster red for every primary action</li>
-                  <li>The primary palette and greyscale</li>
-                  <li>The Effra type scale</li>
+                  <li>The primary palette, extended into full ramps</li>
+                  <li>Effra as the brand typeface</li>
                 </ul>
                 <p className="mt-auto pt-6 text-ash text-xs leading-relaxed">
-                  The shared ISS system above, as LUCA&apos;s starting point.
+                  iLancaster&apos;s primary colours, LUCA&apos;s starting point.
                 </p>
               </div>
               <div
@@ -556,12 +555,18 @@ export default function LucaPage() {
                 <ul className="space-y-2 text-fog text-sm md:text-base leading-relaxed">
                   <li>A desktop layout — a wide dashboard in place of the mobile tab bar</li>
                   <li>Progress cards tracking CV, cover letter and mock interview per application</li>
-                  <li>Task checklists with completion states and a percent-complete header</li>
-                  <li>The red, amber and green rating that makes AI feedback legible</li>
+                  <li>Task checklists with a count beside every bar, never a percentage alone</li>
+                  <li>Status as an icon and a word, never colour alone</li>
                 </ul>
               </div>
             </div>
           </ScrollReveal>
+          <Prose>
+            Instead of inventing a palette, I took iLancaster&apos;s colours, Lancaster red
+            among them, as the base of a four-layer token system: base, semantic colour,
+            semantic type and component, 434 variables in all.
+          </Prose>
+          <LucaTokenSystem />
         </Section>
 
         {/* 9. Deliberate cuts */}
@@ -665,124 +670,13 @@ export default function LucaPage() {
           </PullQuote>
         </Section>
 
-        {/* 11b. The 2026 rebuild — a coded prototype of the shipped design. Shots are
-            feature crops from the prototype (light UI in the page's dark chrome); no
-            `url` on purpose, so the prototype never poses as luca.lancaster.ac.uk. */}
-        <Section title="Rebuilding LUCA as a coded prototype exposed what the Figma files hid">
-          <Prose>
-            After v1, I rebuilt LUCA&apos;s eleven dev-ready Figma exports as a working,
-            clickable prototype and refined the UI as I went. Auditing all thirty-odd frames
-            first showed how far the files had drifted: three product names, a progress label
-            reading &ldquo;40% complete&rdquo; beside &ldquo;5/27 tasks&rdquo;, around twelve
-            type sizes per screen, and six teals doing the same job.
-          </Prose>
-          <Prose>
-            Instead of inventing a palette, I took iLancaster&apos;s colours, Lancaster red
-            among them, as the base of a four-layer token system: base, semantic colour,
-            semantic type and component, 434 variables in all. My first heading typeface was
-            rejected twice, and the root cause was a font stack that quietly picked up an
-            unrelated font installed on my machine. The fix was one family held in one
-            variable: Effra, the University&apos;s brand face, with Figtree standing in, so
-            switching is a single change.
-          </Prose>
-          <LucaTokenSystem />
-          <Prose>
-            Review rounds tightened every screen, but each one drifted further from the layouts the
-            team had already approved. So I rebuilt each screen to match its original export again,
-            fixing only what was genuinely broken.
-          </Prose>
-          {/* Before/after at the same 16:9 ratio: the shipped Figma export vs the prototype matched to it. */}
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mt-6">
-            <SlideFigure
-              src="/assets/luca/interview-populated.png"
-              alt="Original dev-ready export of Mock interviews: identical illustrated tiles, times such as 15 Apr 2025, 13:15PM, no scores, and a CareersAI disclaimer"
-              aspect="1920/1080"
-              caption="The original export: identical tiles, “13:15PM” times and no scores."
-            />
-            <SlideFigure
-              src="/assets/luca/prototype-interviews.png"
-              alt="Prototype Mock interviews matched to the export: the same grid and Start a new interview box, with valid dates and a score and band on every finished interview"
-              aspect="1440/810"
-              caption="The prototype, matched to it: the same layout, valid times, and a score and band on every finished interview."
-            />
-          </div>
-          <div className="mt-6">
-            <DecisionRow
-              label="Scores that coach rather than judge"
-              points={[
-                'Where v1 used red, amber and green, the prototype shows a figure and a band word: “68 /100 · Good”.',
-                'Red never appears on a score, so a weak answer reads as something to work on.',
-                'Competency bars stay neutral, and only the biggest gap takes the accent, so the next thing to work on stands out.',
-              ]}
-              why="Students either over-trusted the AI or dismissed it. A score has to inform without passing judgement."
-              imgSide="left"
-              media={
-                <BrowserShot
-                  src="/assets/luca/prototype-report.png"
-                  alt="Prototype interview feedback, Overall Feedback tab: a 68 out of 100 Good score, up 4 since interview 2, beside an interview summary listing strengths and areas for improvement with links to each question"
-                  aspect="1112/900"
-                />
-              }
-            />
-            <DecisionRow
-              label="Feedback that shows its working"
-              points={[
-                'Every generated block carries a source line.',
-                'Phrases in the student’s own answer link to the feedback point they support.',
-                'Typed answers get an honest estimate, labelled “Estimated by LUCA”.',
-              ]}
-              why="v1 taught me the hardest problem was calibrating trust, so the AI shows its sources."
-              imgSide="right"
-              media={
-                <BrowserShot
-                  src="/assets/luca/prototype-answers.png"
-                  alt="Prototype Per Answer Analysis tab: five questions with their scores and bookmarks, and the first answer’s 7.5 Good verdict with Details and Ways to strengthen tabs"
-                  aspect="1112/780"
-                />
-              }
-            />
-            <DecisionRow
-              label="Nothing lost mid-interview"
-              points={[
-                'Drafts save as students type, and leaving a live interview always asks first.',
-                'Students can skip a question or save and exit at any point, and pick up where they left off.',
-              ]}
-              why="Practice only works if it feels safe to try."
-              imgSide="left"
-              media={
-                <BrowserShot
-                  src="/assets/luca/prototype-live.png"
-                  alt="Prototype live interview in Training mode: question 3 of 5 on the left with a hint and read-aloud control, the student’s typed answer on the right with a 119-word count, and Skip question, Save and exit interview and Submit and next buttons"
-                  aspect="1144/600"
-                />
-              }
-            />
-          </div>
-        </Section>
-
-        {/* 11c. Verification — real numbers from the prototype's own checks, not usage. */}
-        <Section title="The prototype is verified end to end, not just screenshotted" tone="sunken">
-          <MetricGrid>
-            <MetricCard value="0" label="Errors across every screen at desktop and tablet widths" />
-            <MetricCard value="19/19" label="Contrast pairs passing WCAG AA in light and dark" />
-            <MetricCard value="6.0 → 7.5" label="The weakest answer’s score after a retake" />
-          </MetricGrid>
-          <Prose>
-            Several review rounds tightened the screens, then I brought them back to the original
-            exports, keeping the team&apos;s approved layouts and changing only what was genuinely
-            broken: unreadable text, placeholder copy, contradictory numbers and a live interview
-            with no way out.
-          </Prose>
-        </Section>
-
         {/* 12. What I learned */}
         <Section title="What I learned">
           <SubList items={[
             'Designing AI products means designing for appropriate trust. Copy, framing, feedback and feature boundaries all calibrate it.',
             'Institutional constraints are not blockers, they are the brief. GDPR and safeguarding shaped LUCA’s most defensible decisions.',
             'What a product refuses to do matters as much as what it does. LUCA coaches, it never generates, and it hands students back to humans at the moments that matter.',
-            'Build on the institution’s own design language. Taking iLancaster’s tokens verbatim made the prototype feel like the University’s product from the first screen.',
-            'When feedback says “not right”, look for the cause before changing the taste. The “childish” heading was a local font, not a style problem.',
+            'Build on the institution’s own design language. Starting from iLancaster’s colours made LUCA feel like the University’s product from the first screen.',
             'Next time: set team-level must-haves up front with the PM and engineers, instead of negotiating scope round by round.',
           ]} />
         </Section>

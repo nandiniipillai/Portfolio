@@ -58,7 +58,7 @@ Unknown routes redirect to `/` (`next.config.mjs`).
   rebuilt live from her Figma library — `ISSSystemBoard` on both iLancaster and LUCA, `ISSCoreStrip` on
   LUCA) · `LucaTokenSystem` (LUCA's own 4-collection, 434-variable token system
   from the LUCA Figma Style Kit, Light/Dark switch, Figtree via next/font; sits in
-  the LUCA rebuild section). Each case-study page also defines small **local** components
+  the LUCA design-system section). Each case-study page also defines small **local** components
   (`AtAGlance`, `DecisionRow`/`FeatureRow`, `WideFeature`, a diagram).
 - **Brief:** `BriefPage` (wobble/oracle).
 - **About/contact:** `ExperienceTimeline` · `ContactForm`.
@@ -72,7 +72,7 @@ learnings, with a `CaseStudyNav` rail and a walkthrough where a recording exists
 | Study | Accent | Walkthrough | Notes |
 | --- | --- | --- | --- |
 | Baari | `#7ccfd7` | yes (desk booking → Booked sheet) | 6 decisions; current "Mor and Haldi" design (2026-10-19); every shot is the seeded demo workspace, none from the pilot |
-| LUCA | `#F0576B` | yes | outcome leads with "16,000+ students" (deployment scale); 2026 coded-prototype rebuild added after the results (3 decisions + verification metrics, `prototype-*.png` crops, no `url` so it never poses as the live product) |
+| LUCA | `#F0576B` | yes | outcome leads with "16,000+ students" (deployment scale); main screens, walkthrough and token board from the LUCA redesign Figma file; coded-prototype sections removed 2026-12-12 |
 | iLancaster | `#E4002B` | yes | insider arc; 5 decisions incl. Search |
 | SmartUp | `#7C5CFC` | one “See it in motion” band, three recordings (v4) | v3 rebuild 2026-11-18: client never named; local ResearchLoop, RoleCards, TriageBoard, NavEvolution (replaced MergeDiagram), SystemBoard (2025 system as shipped + contrast audit); no quantified outcome exists |
 | Wobble | `#F6C7A0` | cover video | brief; ~650 words |
